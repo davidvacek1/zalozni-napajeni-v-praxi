@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Výkon náhradního zdroje krok za krokem: od jističe k poptávce | Záložní napájení v praxi</title>
+<meta name="description" content="Výkon elektrocentrály odhadnete ve čtyřech krocích. Nejdřív zjistíte, kolik unese přípojka. Potom sečtete spotřebiče a jejich kilowatty převedete na">
+<link rel="canonical" href="https://davidvacek1.github.io/zalozni-napajeni-v-praxi/vykon-nahradniho-zdroje-krok-za-krokem-od-jistice-k-poptavce.html">
+<style>*{box-sizing:border-box}body{font-family:Georgia,'Times New Roman',serif;line-height:1.7;color:#1f2328;background:#f8f9fa;margin:0}
+.wrap{max-width:720px;margin:0 auto;padding:32px 20px 64px}
+header.site{border-bottom:2px solid #1f4e79;padding-bottom:14px;margin-bottom:28px}
+header.site a{color:#1f4e79;text-decoration:none;font-weight:bold;font-size:1.05rem;letter-spacing:.02em}
+h1{font-size:1.7rem;line-height:1.25;margin:.2em 0 .6em}
+h2{font-size:1.15rem;margin:1.8em 0 .4em;color:#1d2b3a}
+p{margin:0 0 1.1em}a{color:#1f5f99}ul{padding-left:1.2em}li{margin:.3em 0}
+nav.more{margin-top:44px;padding-top:20px;border-top:1px solid #dde3ea;font-size:.95rem}
+nav.more h2{font-size:1rem;color:#4a5a6a}nav.more ul{list-style:none;padding:0}
+footer{margin-top:40px;padding-top:18px;border-top:1px solid #dde3ea;font-size:.85rem;color:#6b6b6b}
+@media(max-width:520px){h1{font-size:1.4rem}.wrap{padding:20px 16px 48px}}</style>
+</head>
+<body>
+<div class="wrap">
+<header class="site"><a href="index.html">Záložní napájení v praxi</a></header>
+<article>
+<h1>Výkon náhradního zdroje krok za krokem: od jističe k poptávce</h1>
+<p>Výkon elektrocentrály odhadnete ve čtyřech krocích. Nejdřív zjistíte, kolik unese přípojka. Potom sečtete spotřebiče a jejich kilowatty převedete na kilovoltampéry, prověříte motory a nakonec všechno sepíšete tak, aby se technik dodavatele zdroje nemusel doptávat.</p>
+<h2>Krok 1: strop, který dává přípojka</h2>
+<p>Výchozími údaji jsou jmenovitý proud hlavního jističe a počet fází. Hodnotu přečtete na jističi v elektroměrovém rozvaděči nebo na faktuře za elektřinu. Pro třífázovou přípojku 400 V platí S = √3 × U × I, takže jistič 3 × 32 A odpovídá asi 22,2 kVA. Tohle číslo je strop přípojky. Kolik objekt odebírá doopravdy, záleží na tom, co zrovna běží. Má-li zdroj napájet celý dům nebo celou provozovnu, vychází se ze stropu a stroj se volí s menší rezervou nad ním. Jak velkou rezervu zvolit a proč ji nepřehánět, rozebírá <a href="https://aktualne.tech/tech/hlavni-jistic-vykon-nahradniho-zdroje/">odhad výkonu podle hlavního jističe</a>.</p>
+<p>U jednofázové přípojky se násobí napětím 230 V. Počítejte přitom s tím, že třífázový stroj dělí výkon mezi tři fáze a zátěž zapojená jen na jednu z nich využije zhruba třetinu jeho kapacity.</p>
+<h2>Krok 2: kilowatty proti kilovoltampérům</h2>
+<p>Štítky spotřebičů uvádějí kilowatty, technické listy elektrocentrál na prvním místě kilovoltampéry. Rozdíl je dán účiníkem. Činný výkon v kW koná práci, zdánlivý výkon v kVA určuje proud, který teče vinutím alternátoru a kabely. U zdrojů se kW obvykle dopočítávají pro účiník 0,8, takže stroj 15 kVA dá 12 kW činného výkonu.</p>
+<p>Při sčítání spotřebičů proto kilowatty vydělte 0,8 a teprve výsledek porovnávejte s nabídkou strojů. Proč alternátor omezuje proud a motor činný výkon, vysvětluje <a href="https://scalar.usc.edu/works/cinny-a-zdanlivy-vykon-kva/index">rozdíl mezi činným a zdánlivým výkonem</a> na příkladu stroje 100 kVA.</p>
+<p>Pozor na štítky elektromotorů. Kilowatty na nich udávají, co motor odevzdá na hřídeli. Ze sítě odebírá o ztráty více, a proto je přesnější vycházet ze jmenovitého proudu, který štítek uvádí také.</p>
+<h2>Krok 3: motory, které se rozbíhají</h2>
+<p>Ustálený součet ještě neříká, jestli zdroj zvládne zapnutí čerpadla, kompresoru nebo ventilátoru. Asynchronní motor si při rozběhu vezme několikanásobek svého jmenovitého proudu a elektrocentrála na takový skok reaguje poklesem napětí a otáček. Ve veřejné síti tuhle špičku obvykle nezaznamenáte, u zdroje s omezeným výkonem může rozhodnout o tom, zda motor naběhne a zda ostatní spotřebiče pokles ustojí.</p>
+<p>Rozhoduje hlavně největší motor a způsob jeho spouštění. Přímý start dá zdroji celý záběrový proud v jednom skoku. Hvězda-trojúhelník ho při rozběhu sníží zhruba na třetinu, přepnutí do trojúhelníku ale přinese druhý skok, který u čerpadla může být i vyšší než při přímém startu. Softstartér drží proud plynule na nastavené mezi. Frekvenční měnič špičku téměř odstraní, zato zdroj zatěžuje vyššími harmonickými.</p>
+<p>U každého motoru, který spíná sám plovákem nebo tlakovým spínačem, počítejte s tím, že se rozběhne ve chvíli, kdy už běží všechno ostatní. Motory, které zapíná obsluha, se naopak dají seřadit: největší se pustí jako první, dokud zdroj nic jiného nenapájí, a zbytek se připojuje až po něm, jak to podrobněji probírá text o <a href="https://pad.unistra.fr/p/elektrocentrala-rozbeh-motoru-nahradni-zdroj">rozběhu motorů na elektrocentrále</a>.</p>
+<h2>Krok 4: podklady pro technika</h2>
+<p>Z předchozích kroků vzniká sada údajů, ze kterých technik velikost stroje ověří. Váš odhad mu práci usnadní, konečnou volbu ale nechte na něm, protože zná chování konkrétních strojů při skokové zátěži. Do poptávky patří:</p>
+<ul><li>strop přípojky z kroku 1, tedy hodnota hlavního jističe a počet fází, ideálně s fotkou,</li><li>seznam z kroku 2: spotřebiče, které poběží současně, s výkonem a proudem ze štítku,</li><li>motory z kroku 3: ten největší se způsobem spouštění a všechny, které spínají samy,</li><li>k tomu doba provozu a přístup ke stanovišti stroje.</li></ul>
+<p>U každého čísla uveďte jednotku. Samotné „30“ může znamenat ampéry jističe, kilowatty i kilovoltampéry a technik by musel hádat. Co dalšího do zprávy připsat a jaké fotky přiložit, shrnuje návod, jak <a href="https://pad.elearning.uni-bremen.de/p/epc-jak-pripravit-poptavku-nahradni-zdroj">sestavit poptávku na náhradní zdroj</a>.</p>
+<p>Zapojení do instalace objektu patří elektrikáři. Zdroj musí být od sítě distributora oddělený přepínačem a stroj pracuje venku, nikdy v uzavřeném prostoru.</p>
+<p><strong>Zdroje k tématu:</strong> <a href="https://aktualne.tech/tech/hlavni-jistic-vykon-nahradniho-zdroje/">Hodnota na hlavním jističi jako vodítko</a> · <a href="https://scalar.usc.edu/works/cinny-a-zdanlivy-vykon-kva/index">Činný a zdánlivý výkon v praxi</a> · <a href="https://pad.unistra.fr/p/elektrocentrala-rozbeh-motoru-nahradni-zdroj">Rozběh motorů na náhradním zdroji</a> · <a href="https://pad.elearning.uni-bremen.de/p/epc-jak-pripravit-poptavku-nahradni-zdroj">Jak připravit poptávku na náhradní zdroj, aby technik navrhl správný výkon</a></p>
+</article>
+<nav class="more"><h2>Další témata</h2><ul><li><a href="jak-firmu-provest-odstavkou-elektriny-aby-it-i-provoz-nespadly.html">Jak firmu provést odstávkou elektřiny, aby IT i provoz nespadly</a></li><li><a href="proc-u-chlazeni-ledu-a-nemocnic-rozhoduje-cas-bez-proudu.html">Proč u chlazení, ledu a nemocnic rozhoduje čas bez proudu</a></li><li><a href="stavba-bez-pripojky-proc-se-odber-proudu-meni-s-druhem-prace.html">Stavba bez přípojky: proč se odběr proudu mění s druhem práce</a></li><li><a href="ctyri-udaje-ktere-si-pripravte-driv-nez-poptate-elektrocentralu.html">Čtyři údaje, které si připravte dřív, než poptáte elektrocentrálu</a></li><li><a href="index.html">Všechna témata</a></li></ul></nav>
+<footer>Informační stránky o záložních zdrojích, elektrocentrálách a provozu bez sítě.</footer>
+</div>
+</body>
+</html>

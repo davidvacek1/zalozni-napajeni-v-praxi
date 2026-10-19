@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jak firmu provést odstávkou elektřiny, aby IT i provoz nespadly | Záložní napájení v praxi</title>
+<meta name="description" content="Plánovanou odstávku musí distributor ohlásit nejméně 15 dní dopředu. Na přípravu serverů, sítě a výroby tak firma má zhruba dva týdny. Připravte se hlavně">
+<link rel="canonical" href="https://davidvacek1.github.io/zalozni-napajeni-v-praxi/jak-firmu-provest-odstavkou-elektriny-aby-it-i-provoz-nespadly.html">
+<style>*{box-sizing:border-box}body{font-family:Georgia,'Times New Roman',serif;line-height:1.7;color:#1f2328;background:#f8f9fa;margin:0}
+.wrap{max-width:720px;margin:0 auto;padding:32px 20px 64px}
+header.site{border-bottom:2px solid #1f4e79;padding-bottom:14px;margin-bottom:28px}
+header.site a{color:#1f4e79;text-decoration:none;font-weight:bold;font-size:1.05rem;letter-spacing:.02em}
+h1{font-size:1.7rem;line-height:1.25;margin:.2em 0 .6em}
+h2{font-size:1.15rem;margin:1.8em 0 .4em;color:#1d2b3a}
+p{margin:0 0 1.1em}a{color:#1f5f99}ul{padding-left:1.2em}li{margin:.3em 0}
+nav.more{margin-top:44px;padding-top:20px;border-top:1px solid #dde3ea;font-size:.95rem}
+nav.more h2{font-size:1rem;color:#4a5a6a}nav.more ul{list-style:none;padding:0}
+footer{margin-top:40px;padding-top:18px;border-top:1px solid #dde3ea;font-size:.85rem;color:#6b6b6b}
+@media(max-width:520px){h1{font-size:1.4rem}.wrap{padding:20px 16px 48px}}</style>
+</head>
+<body>
+<div class="wrap">
+<header class="site"><a href="index.html">Záložní napájení v praxi</a></header>
+<article>
+<h1>Jak firmu provést odstávkou elektřiny, aby IT i provoz nespadly</h1>
+<p>Plánovanou odstávku musí distributor ohlásit nejméně 15 dní dopředu. Na přípravu serverů, sítě a výroby tak firma má zhruba dva týdny. Připravte se hlavně na dva okamžiky: samotné vypnutí a návrat napětí, kdy se všechno rozbíhá najednou. Mezi nimi stačí, aby běželo jen to, co jste si předem vybrali.</p>
+<h2>První týden: kdo vede přípravu, co musí běžet a elektrikář
+Hned první den určete, kdo celou přípravu povede; ten pak rozepíše, <a href="https://respektinstitut.cz/oznameni-odstavky-elektriny-ve-firme/">co zařídit v týdnech před vypnutím</a>, na konkrétní lidi a termíny.</h2>
+<p>Začněte mapou závislostí. Běžící server nikomu nepomůže, když stojí síťové prvky (switch, firewall, router) nebo koncové zařízení poskytovatele internetu, přes které se k němu lidé připojují. Řídicí systém linky zase může potřebovat licenční server nebo databázi v jiné místnosti. Ke každému systému si zapište, na čem závisí a kdo ho po odstávce zkontroluje.</p>
+<p>Současně se rozhoduje o penězích. Na odškodnění za zastavenou linku nebo nedokončenou zakázku nespoléhejte; když distributor lhůtu dodrží, zákon nárok na náhradu škody vylučuje. Přehled toho, jaké <a href="https://etherpad.uni-wuppertal.de/p/elektrocentrala-planovane-preruseni-dodavky-lhuty">lhůty a povinnosti má distributor</a> a co se dá po odstávce ověřit, vám pomůže odhadnout, s čím počítat.</p>
+<p>Pokud má něco běžet ze stroje, pošlete elektrikáři během prvních dnů seznam okruhů a hodnotu hlavního jističe. Posoudí, kde zdroj připojit přes přepínač, který objekt odpojí od sítě distributora, a kam stroj venku postavit, aby výfukové plyny nešly do budovy. Do konce týdne by mělo být rozhodnuto, jestli provoz zastavíte, nebo část firmy pojede ze záložního zdroje. Pokud zdroj potřebujete, má být v té chvíli už objednaný.</p>
+<h2>Druhý týden: přistavení, automatika a zkouška nanečisto
+Když odstávka vychází na noc nebo víkend a u stroje nikdo nebude, dává smysl <a href="https://alumni.life.edu/sslpage.aspx?pid=260&amp;dgs884=3&amp;tid884=71774">automatický start s přepínačem ATS</a>. I s automatikou ale zůstanou spotřebiče několik sekund bez proudu, než stroj naběhne a přepne. Tento úsek musí překlenout UPS. Než se na ni spolehnete, přečtěte si na jejím displeji nebo v jejím rozhraní aktuální zátěž a odhad výdrže a porovnejte je s tím, kolik minut potřebují servery na řízené vypnutí. Celý řetězec si nechte od elektrikáře vyzkoušet předem, mimo pracovní dobu.</h2>
+<h2>Den předem a den odstávky: vypínat od aplikací po úložiště
+Den předem zkontrolujte na webu distributora nebo v jeho upozornění, že se termín nezměnil, protože stroj, elektrikář i lidé na směně jsou objednaní právě na něj.</h2>
+<p>Pokud firma nejede ze zdroje, vypínejte řízeně a s rezervou; <a href="https://kazdodenne.eu/serverovna-male-firmy-ups-agregat/">jak dlouho UPS v serverovně vydrží</a>, záleží hlavně na zátěži a stáří baterií. Postupujte shora dolů:</p>
+<p>1. Ukončete aplikace a uložte rozpracovaná data. 2. Vypněte virtuální stroje a servery, úložiště jako poslední. 3. U výrobních strojů s automatickým rozběhem vypněte hlavní vypínač, aby se po návratu napětí nerozjely bez obsluhy. 4. Zapište čas skutečného vypnutí.</p>
+<h2>Návrat sítě: druhý kritický okamžik
+Proud se vrátí, jakmile technici práci dokončí, takže může naskočit ještě před časem uvedeným v oznámení. Mějte proto na místě člověka, který zná pořadí zapínání, už s rezervou před ohlášeným koncem. Zapínejte v opačném pořadí než při vypínání: nejdřív síťové prvky a připojení k internetu, potom úložiště, servery a nakonec aplikace. Až aplikace běží, ověřte, že doběhly plánované zálohy, které odstávka přerušila. Výrobní stroje spouštějte jeden po druhém, protože záběrové proudy současně startujících motorů se sečtou a hlavní jistič pak může vypadnout.</h2>
+<p>Jela-li firma ze zdroje, při běžném přepnutí zpět na síť proud ještě jednou krátce zmizí. Tento okamžik musí servery přečkat na UPS. Když síť drží, ověřte, že se baterie dobíjí a že UPS nezůstala na baterii kvůli napětí mimo svůj rozsah. Pokud UPS ukládá události, z jejího záznamu vyčtete, kolikrát během dne přešla na baterii a jak hluboko se vybila; podle toho poznáte, jestli příště stačí stejná rezerva.</p>
+<p><strong>Zdroje k tématu:</strong> <a href="https://respektinstitut.cz/oznameni-odstavky-elektriny-ve-firme/">Oznámení o odstávce elektřiny ve firmě</a> · <a href="https://etherpad.uni-wuppertal.de/p/elektrocentrala-planovane-preruseni-dodavky-lhuty">Plánované přerušení dodávky</a> · <a href="https://alumni.life.edu/sslpage.aspx?pid=260&amp;dgs884=3&amp;tid884=71774">Automatický start a přepínač ATS</a> · <a href="https://kazdodenne.eu/serverovna-male-firmy-ups-agregat/">Serverovna malé firmy při výpadku</a></p>
+</article>
+<nav class="more"><h2>Další témata</h2><ul><li><a href="proc-u-chlazeni-ledu-a-nemocnic-rozhoduje-cas-bez-proudu.html">Proč u chlazení, ledu a nemocnic rozhoduje čas bez proudu</a></li><li><a href="stavba-bez-pripojky-proc-se-odber-proudu-meni-s-druhem-prace.html">Stavba bez přípojky: proč se odběr proudu mění s druhem práce</a></li><li><a href="proud-na-venkovni-akci-od-vecerni-spicky-po-nocni-klid.html">Proud na venkovní akci: od večerní špičky po noční klid</a></li><li><a href="vykon-nahradniho-zdroje-krok-za-krokem-od-jistice-k-poptavce.html">Výkon náhradního zdroje krok za krokem: od jističe k poptávce</a></li><li><a href="index.html">Všechna témata</a></li></ul></nav>
+<footer>Informační stránky o záložních zdrojích, elektrocentrálách a provozu bez sítě.</footer>
+</div>
+</body>
+</html>
