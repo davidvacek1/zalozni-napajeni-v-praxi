@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Proč jistič vypadne, i když má zdroj výkon nazbyt | Záložní napájení v praxi</title>
+<meta name="description" content="Na akci v hale se může stát, že celkový odběr je pod výkonem zdroje, a přesto vypne jistič. Příčinou bývá jedna fáze, na kterou se sešlo víc spotřebičů">
+<link rel="canonical" href="https://davidvacek1.github.io/zalozni-napajeni-v-praxi/proc-jistic-vypadne-i-kdyz-ma-zdroj-vykon-nazbyt.html">
+<style>*{box-sizing:border-box}body{font-family:Georgia,'Times New Roman',serif;line-height:1.7;color:#1f2328;background:#f8f9fa;margin:0}
+.wrap{max-width:720px;margin:0 auto;padding:32px 20px 64px}
+header.site{border-bottom:2px solid #1f4e79;padding-bottom:14px;margin-bottom:28px}
+header.site a{color:#1f4e79;text-decoration:none;font-weight:bold;font-size:1.05rem;letter-spacing:.02em}
+h1{font-size:1.7rem;line-height:1.25;margin:.2em 0 .6em}
+h2{font-size:1.15rem;margin:1.8em 0 .4em;color:#1d2b3a}
+p{margin:0 0 1.1em}a{color:#1f5f99}ul{padding-left:1.2em}li{margin:.3em 0}
+nav.more{margin-top:44px;padding-top:20px;border-top:1px solid #dde3ea;font-size:.95rem}
+nav.more h2{font-size:1rem;color:#4a5a6a}nav.more ul{list-style:none;padding:0}
+footer{margin-top:40px;padding-top:18px;border-top:1px solid #dde3ea;font-size:.85rem;color:#6b6b6b}
+@media(max-width:520px){h1{font-size:1.4rem}.wrap{padding:20px 16px 48px}}</style>
+</head>
+<body>
+<div class="wrap">
+<header class="site"><a href="index.html">Záložní napájení v praxi</a></header>
+<article>
+<h1>Proč jistič vypadne, i když má zdroj výkon nazbyt</h1>
+<p>Na akci v hale se může stát, že celkový odběr je pod výkonem zdroje, a přesto vypne jistič. Příčinou bývá jedna fáze, na kterou se sešlo víc spotřebičů, než unese. Z celkového výkonu stroje se to nepozná, protože o vypnutí rozhoduje proud v každé fázi zvlášť.</p>
+<h2>Proč nestačí sledovat celkový výkon</h2>
+<p>Každá fáze třífázového zdroje unese jen jmenovitý proud, který uvádí dokumentace stroje. Počítače, pulty, konvice i světla na 230 V berou proud vždy jen z jedné fáze. Když se většina z nich sejde na téže fázi, ta narazí na svůj limit, zatímco zbylé dvě zůstávají málo vytížené.</p>
+<p>Vícepólový jistič hlídá každý pól samostatně. Vypne celý, když proud kterýmkoli pólem překročí jmenovitou hodnotu natolik a tak dlouho, jak určuje jeho vypínací charakteristika, i když ostatní póly vedou málo. Na příkladu stánků s kávovary a konvicemi se dá spočítat, <a href="https://scalar.usc.edu/works/nesymetricka-zatez-trifazoveho-zdroje/index">proč jedna přetížená fáze omezí stroj</a>, přestože celkový odběr je pod jeho výkonem.</p>
+<p>Nesymetrie škodí i tehdy, když jistič ještě drží. Návod jednoho výrobce elektrocentrál upozorňuje, že při přetížení jedné fáze regulátor napětí zvýší napětí na ostatních fázích a připojené přístroje se mohou poškodit. Pro svůj model uvádí i povolený rozdíl zatížení mezi fázemi, u vašeho stroje proto platí hodnota z jeho vlastního návodu.</p>
+<h2>Kde se nerovnováha na akcích v hale schovává</h2>
+<p>Na LAN párty jde o velké množství stejných spotřebičů. Hráči zapojují prodlužovačky do nejbližší volné zásuvky a bez rozpisu nikdo nesleduje, ke které fázi zásuvka patří. Jak pořadatelé víkendového turnaje rozdělili <a href="https://infosvet.eu/technologie/lan-party-sportovni-hala/">herní stoly mezi fáze a okruhy</a>, se dá použít jako vzor pro každou akci s mnoha počítači.</p>
+<p>Počítače se spínanými zdroji zatěžují nulový vodič i při vyrovnaných fázích. U dočasného rozvodu pro mnoho počítačů se elektrikáře zeptejte, jaký průřez nulového vodiče zvolil v kabelech a rozvodnicích a zda s počítači v návrhu počítal.</p>
+<p>Na plese se před večeří zapínají najednou jednofázové spotřebiče výdeje, například konvice, kávovar a menší ohřívače jídla. Kdo je zapojí podle toho, kde v kuchyni stojí, může přetížit jednu fázi právě ve chvíli, kdy se vydává jídlo. Jak se dá <a href="https://aktualne.tech/kultura/obecni-ples-sokolovna/">zátěž obecního plesu rozdělit</a> mezi přípojku sokolovny a elektrocentrálu, ukazuje rozpis kuchyně, kapely a sálu.</p>
+<p>V divadle se odběr mění s každou změnou světla. Ohřívače hlediště bývají třífázové. Stmívač má sice třífázový přívod, jeho kanály ale napájejí reflektory vždy z jedné fáze, takže když svítí jen část kanálů, zatížení fází se rozchází. Další nerovnováhu přidávají jednofázové spotřebiče v režii a zázemí. S kolísavým odběrem počítá i volba stroje pro <a href="https://aktualne.tech/kultura/adventni-divadlo-tovarni-hala/">adventní divadlo v tovární hale</a>.</p>
+<h2>Zkouška plného odběru před akcí</h2>
+<p>Rozdělení na papíře je odhad, ověří ho až skutečné zapojení. Spouštění a zatěžování se řídí návodem výrobce konkrétního stroje.</p>
+<p>Zdroj stojí venku, mimo okna, dveře a místa, kudy budova nasává vzduch. Pokud má napájet okruhy haly, zapojí ho elektrikář s příslušnou kvalifikací přes přepínač, aby zdroj nedodával proud zpět do sítě.</p>
+<p>Zkoušku naplánujte nejlépe den předem:</p>
+<ol><li>Zapněte všechno, co poběží současně v nejnáročnější chvíli akce. Pokud spotřebiče přivezou až účastníci, nechte měření provést hned po jejich zapojení, ještě před začátkem programu.</li><li>Elektrikář změří klešťovým ampérmetrem proud ve všech fázích a v nulovém vodiči.</li><li>Naměřené proudy porovná se jmenovitým proudem fáze z dokumentace stroje.</li><li>Spotřebiče z nejvíc zatížené fáze přesune na méně zatíženou a měření zopakuje.</li></ol>
+<p><strong>Zdroje k tématu:</strong> <a href="https://infosvet.eu/technologie/lan-party-sportovni-hala/">LAN párty ve sportovní hale: 300 počítačů a jistič, který to nevydržel</a> · <a href="https://aktualne.tech/kultura/obecni-ples-sokolovna/">Obecní ples v sokolovně se slabou přípojkou: kuchyně, kapela a světla na jeden večer</a> · <a href="https://aktualne.tech/kultura/adventni-divadlo-tovarni-hala/">Adventní divadlo v bývalé tovární hale: světla, zvuk a teplo v budově bez funkční přípojky</a> · <a href="https://scalar.usc.edu/works/nesymetricka-zatez-trifazoveho-zdroje/index">Nesymetrické zatížení třífázového zdroje: proč jedna přetížená fáze omezí celý stroj</a></p>
+</article>
+<nav class="more"><h2>Další témata</h2><ul><li><a href="jak-pripravit-a-zrevidovat-docasny-rozvod-nez-prijde-pripojka.html">Jak připravit a zrevidovat dočasný rozvod, než přijde přípojka</a></li><li><a href="jak-rozdelit-okruhy-na-nutne-a-odlozitelne-pred-vypadkem.html">Jak rozdělit okruhy na nutné a odložitelné před výpadkem</a></li><li><a href="jak-jistit-rozptyleny-areal-aby-porucha-stanku-nezhasla-vse.html">Jak jistit rozptýlený areál, aby porucha stánku nezhasla vše</a></li><li><a href="index.html">Všechna témata</a></li></ul></nav>
+<footer>Informační stránky o záložních zdrojích, elektrocentrálách a provozu bez sítě.</footer>
+</div>
+</body>
+</html>
