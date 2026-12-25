@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kdy na technologii bez přestávky nestačí jeden agregát | Záložní napájení v praxi</title>
+<meta name="description" content="Některé provozy snesou krátké přerušení na dobu startu záložního stroje, delší výpadek jim už škodí. Celotělová kryokomora po delším vypnutí ztratí chlad">
+<link rel="canonical" href="https://davidvacek1.github.io/zalozni-napajeni-v-praxi/kdy-na-technologii-bez-prestavky-nestaci-jeden-agregat.html">
+<style>*{box-sizing:border-box}body{font-family:Georgia,'Times New Roman',serif;line-height:1.7;color:#1f2328;background:#f8f9fa;margin:0}
+.wrap{max-width:720px;margin:0 auto;padding:32px 20px 64px}
+header.site{border-bottom:2px solid #1f4e79;padding-bottom:14px;margin-bottom:28px}
+header.site a{color:#1f4e79;text-decoration:none;font-weight:bold;font-size:1.05rem;letter-spacing:.02em}
+h1{font-size:1.7rem;line-height:1.25;margin:.2em 0 .6em}
+h2{font-size:1.15rem;margin:1.8em 0 .4em;color:#1d2b3a}
+p{margin:0 0 1.1em}a{color:#1f5f99}ul{padding-left:1.2em}li{margin:.3em 0}
+nav.more{margin-top:44px;padding-top:20px;border-top:1px solid #dde3ea;font-size:.95rem}
+nav.more h2{font-size:1rem;color:#4a5a6a}nav.more ul{list-style:none;padding:0}
+footer{margin-top:40px;padding-top:18px;border-top:1px solid #dde3ea;font-size:.85rem;color:#6b6b6b}
+@media(max-width:520px){h1{font-size:1.4rem}.wrap{padding:20px 16px 48px}}</style>
+</head>
+<body>
+<div class="wrap">
+<header class="site"><a href="index.html">Záložní napájení v praxi</a></header>
+<article>
+<h1>Kdy na technologii bez přestávky nestačí jeden agregát</h1>
+<p>Některé provozy snesou krátké přerušení na dobu startu záložního stroje, delší výpadek jim už škodí. Celotělová kryokomora po delším vypnutí ztratí chlad a před první procedurou se musí znovu vychladit. Hala s pěstebními patry bez oken zase bez světel, větrání a závlahy rychle mění teplotu i vlhkost.</p>
+<p>Záloha pro takové provozy stojí na dvou rozhodnutích. První se týká toho, co nastane, když jediný záložní stroj selže nebo stojí v servisu. Druhé řeší, čím překlenout dobu do jeho startu a které přístroje to potřebují.</p>
+<h2>Čtyři otázky před rozhodnutím o druhém stroji</h2>
+<p>Když celý odběr unese jeden agregát a vedle něj stojí druhý stejného výkonu, mluví se o zapojení N+1. Jeden ze strojů pak může jít do servisu nebo selhat a provoz to nezastaví. Jeden agregát bez rezervy odpovídá zapojení N a jeho porucha vyřadí celou zálohu.</p>
+<p>Rozhodnout pomohou odpovědi na čtyři otázky:</p>
+<ul><li>Jak dlouho technologie vydrží bez napájení, než vznikne škoda? Údaj hledejte u výrobce zařízení nebo v záznamech teplot.</li><li>Co se stane, když záložní stroj při výpadku nenastartuje?</li><li>Kdy půjde stroj do servisu a co bude v té době chránit provoz?</li><li>Které okruhy musí na zálohu hned a které mohou počkat?</li></ul>
+<p>Jak sestavit seznam okruhů, které musí běžet současně, ukazuje <a href="https://jednozdravi.eu/vertikalni-farma-mikrozelenina/">vertikální farma s LED svítidly v zimě</a>. Pokud by jedno selhání zálohy způsobilo škodu, kterou si provoz nemůže dovolit, vychází zapojení N+1.</p>
+<h2>Čím překlenout dobu do startu stroje</h2>
+<p>Po výpadku sítě agregát s automatickým startem nastartuje. Přepínač na něj převede odběr, až napětí a frekvence stroje dosáhnou nastavené meze, a do té doby zůstávají okruhy bez proudu.</p>
+<p>Online UPS napájí vybrané okruhy ze svého měniče bez jakékoli mezery, jiné typy přepnou na baterie během několika milisekund. Jak dlouho baterie vydrží, určuje jejich kapacita a velikost zátěže.</p>
+<p>Obě zařízení se tak doplňují: UPS drží vybrané okruhy během startu, agregát potom celý provoz po celou dobu výpadku. Stejný sled používají datové sály a nemocnice, kde se <a href="https://scalar.usc.edu/works/napajeni-datovych-zdravotnickych-provozu-n1/index">napájení datových a zdravotnických provozů přes UPS</a> navrhuje spolu s agregátem, ze kterého se UPS po startu napájí.</p>
+<p>Na UPS patří přístroje, kterým vadí i krátké přerušení, například řídicí elektronika, jejíž restart by narušil provoz. Kompresory a další velké motory počkají na start agregátu, pokud projektant podle údajů výrobce technologie nerozhodne jinak. Jak se na ohlášenou odstávku připravit u provozu s dlouhým náběhem, rozebírá <a href="https://ozdravi.eu/sluzby/kryokomora-odstavka/">kryokomora během plánované odstávky elektřiny</a>.</p>
+<h2>Na co myslet při zapojení</h2>
+<p>Zapojení více strojů, přepínačů a UPS navrhuje projektant a provádí elektrikář s příslušnou kvalifikací. Stroje připojuje přes přepínač, který nedovolí propojit zdroj a distribuční síť současně, takže proud nemůže téct zpět do sítě. Agregáty stojí venku, výfukem mimo okna, dveře a nasávání vzduchotechniky.</p>
+<p>Start, zatěžování i obsluha se řídí návodem výrobce konkrétního stroje. Pozor také na okamžik, kdy se na agregátu vypne velký kompresor, protože zbylým spotřebičům pak hrozí <a href="https://alumni.life.edu/sslpage.aspx?pid=260&amp;dgs884=3&amp;tid884=74426">překmit otáček a napětí po odlehčení</a> soustrojí.</p>
+<p>Celé zapojení ověřte zkouškou pod zátěží, včetně situace, kdy jeden ze strojů záměrně odstavíte. Naměřené hodnoty a zjištěné nedostatky si zapište a podle nich upravte postup pro obsluhu.</p>
+<p><strong>Zdroje k tématu:</strong> <a href="https://ozdravi.eu/sluzby/kryokomora-odstavka/">Kryokomora a ohlášená odstávka elektřiny: proč chlazení na −110 °C nejde jen tak vypnout a zase zapnout</a> · <a href="https://jednozdravi.eu/vertikalni-farma-mikrozelenina/">Vertikální farma s mikrozeleninou v zimě: LED světla, závlaha a klima v hale bez oken</a> · <a href="https://scalar.usc.edu/works/napajeni-datovych-zdravotnickych-provozu-n1/index">Napájení datových a zdravotnických provozů: UPS, agregát a redundance N+1</a> · <a href="https://alumni.life.edu/sslpage.aspx?pid=260&amp;dgs884=3&amp;tid884=74426">Náhlé odpojení velké zátěže od agregátu: překmit otáček a napětí a co může poškodit</a></p>
+</article>
+<nav class="more"><h2>Další témata</h2><ul><li><a href="jak-urcit-velikost-zalozniho-zdroje-pro-dum-ktery-topi-elektrinou.html">Jak určit velikost záložního zdroje pro dům, který topí elektřinou</a></li><li><a href="jak-zajistit-centralu-na-chalupu-nebo-k-chate-spolku-pres-svatky.html">Jak zajistit centrálu na chalupu nebo k chatě spolku přes svátky</a></li><li><a href="kolik-vykonu-agregatu-zbude-na-hrebeni-v-lese-a-v-mrazu.html">Kolik výkonu agregátu zbude na hřebeni, v lese a v mrazu</a></li><li><a href="index.html">Všechna témata</a></li></ul></nav>
+<footer>Informační stránky o záložních zdrojích, elektrocentrálách a provozu bez sítě.</footer>
+</div>
+</body>
+</html>

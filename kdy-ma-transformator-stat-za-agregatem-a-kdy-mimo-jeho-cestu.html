@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kdy má transformátor stát za agregátem a kdy mimo jeho cestu | Záložní napájení v praxi</title>
+<meta name="description" content="Mezi agregátem a spotřebiči se občas ocitne transformátor. Zvyšuje napětí pro zkoušku zařízení nebo odděluje technologii od rozvodu. Jindy je předmětem">
+<link rel="canonical" href="https://davidvacek1.github.io/zalozni-napajeni-v-praxi/kdy-ma-transformator-stat-za-agregatem-a-kdy-mimo-jeho-cestu.html">
+<style>*{box-sizing:border-box}body{font-family:Georgia,'Times New Roman',serif;line-height:1.7;color:#1f2328;background:#f8f9fa;margin:0}
+.wrap{max-width:720px;margin:0 auto;padding:32px 20px 64px}
+header.site{border-bottom:2px solid #1f4e79;padding-bottom:14px;margin-bottom:28px}
+header.site a{color:#1f4e79;text-decoration:none;font-weight:bold;font-size:1.05rem;letter-spacing:.02em}
+h1{font-size:1.7rem;line-height:1.25;margin:.2em 0 .6em}
+h2{font-size:1.15rem;margin:1.8em 0 .4em;color:#1d2b3a}
+p{margin:0 0 1.1em}a{color:#1f5f99}ul{padding-left:1.2em}li{margin:.3em 0}
+nav.more{margin-top:44px;padding-top:20px;border-top:1px solid #dde3ea;font-size:.95rem}
+nav.more h2{font-size:1rem;color:#4a5a6a}nav.more ul{list-style:none;padding:0}
+footer{margin-top:40px;padding-top:18px;border-top:1px solid #dde3ea;font-size:.85rem;color:#6b6b6b}
+@media(max-width:520px){h1{font-size:1.4rem}.wrap{padding:20px 16px 48px}}</style>
+</head>
+<body>
+<div class="wrap">
+<header class="site"><a href="index.html">Záložní napájení v praxi</a></header>
+<article>
+<h1>Kdy má transformátor stát za agregátem a kdy mimo jeho cestu</h1>
+<p>Mezi agregátem a spotřebiči se občas ocitne transformátor. Zvyšuje napětí pro zkoušku zařízení nebo odděluje technologii od rozvodu. Jindy je předmětem výměny a agregát musí napájet rozvod bez něj. Pokud transformátor za agregátem zůstává, při volbě zdroje nejvíce záleží na chvíli, kdy se zapíná.</p>
+<h2>Nejdřív rozhodněte, zda má transformátor v cestě být</h2>
+<p>Když se zkouší stroj stavěný na vyšší napětí, než jaké je v hale, bývá první volbou zvyšující transformátor. Druhou možnost popisuje <a href="https://aktualne.tech/tech/zkouska-pohonu-690v/">zkouška pohonu na 690 V z dieselového zdroje</a>: zdroj vyrobí potřebné napětí sám a zařízení napájí přímo. Transformátor, který v řetězci chybí, nemusí zdroj ani magnetizovat.</p>
+<p>Při odstávce je transformátor naopak předmětem práce a do cesty agregátu nepatří. Při <a href="https://aktualne.tech/tech/vymena-transformatoru-vanocni-odstavka/">výměně transformátoru přes vánoční odstávku</a> napájí stroj jen vybrané okruhy nízkého napětí. Na stroj se přepnou až ve chvíli, kdy je přívod od transformátoru rozpojený. Stejně postupovalo <a href="https://infosvet.eu/spolecnost/divadlo-premiera-trafostanice/">divadlo hrající týden bez přípojky</a>, kde elektrikář před připojením zdroje rozpojil hlavní vypínač.</p>
+<p>Důvodem je bezpečnost. Rozvod, který není oddělený od sítě, může napětí ze zdroje přenést zpět do distribučních vedení, a to i daleko od budovy. Připojení k rozvodu budovy proto dělá elektrikář s odpovídající kvalifikací, a to vždy přes přepínač.</p>
+<h2>Co se děje při připnutí transformátoru</h2>
+<p>Po zapnutí se jádro transformátoru může přesytit a vinutí krátce odebírá proud, který bývá násobkem jmenovitého. Velikost nárazu závisí na zbytkovém magnetismu jádra a na okamžiku sepnutí, proto se při každém zapnutí liší. Podle výrobce transformátorové techniky odeznívá tím déle, čím je transformátor větší.</p>
+<p>Síť je tužší zdroj a napětí při nárazu poklesne jen málo. Na agregátu stejný proud vyvolá hlubší pokles, při kterém se může rozpojit stykač nebo vypnout citlivá zátěž. Při sestavování pořadí zapínání proto počítejte s tím, že <a href="https://alumni.bowdoin.edu/reunion/page.aspx?pid=1111&amp;dgs6717=3&amp;tid6717=65603">magnetizační proudový náraz na agregátu</a> sníží napětí i pro spotřebiče, které už běží.</p>
+<h2>Pořadí rozhodnutí před poptávkou zdroje</h2>
+<p>Než poptávku odešlete, projděte s elektrikářem tyto otázky v uvedeném pořadí:</p>
+<ol><li>Lze transformátor z řetězce vyřadit a zařízení napájet přímo zdrojem s potřebným napětím?</li><li>Lze transformátor zapnout jako první na nezatížený stroj a spotřebiče přidat až po odeznění nárazu?</li><li>Umožňuje stroj podle dokumentace výrobce postup nabuzení, který náraz omezí? Potvrďte to s dodavatelem.</li><li>Pokud nejde nic z toho, zvolte stroj podle toho, jak velký pokles napětí snese nejcitlivější zátěž, a nastavení ochran generátoru proberte s dodavatelem tak, aby při krátkém nárazu nevypínaly.</li></ol>
+<p>První otázka bývá nejjednodušší, protože vyřazením transformátoru odpadá i jeho náraz. Druhá a třetí otázka se týkají hlavně pořadí a vybavení stroje. Čtvrtá otázka obvykle vede k většímu stroji a ten pak při běžném provozu jede s malým zatížením.</p>
+<p>Odpovědi patří do poptávky spolu se štítkovými údaji transformátoru a seznamem zátěže, která bude na stroji při zapnutí transformátoru. Postup zapínání a nastavení ochran vychází z návodu výrobce konkrétního stroje. Pro náraz i běžný chod platí, že agregát stojí venku, mimo okna, dveře a nasávání vzduchotechniky.</p>
+<p><strong>Zdroje k tématu:</strong> <a href="https://aktualne.tech/tech/zkouska-pohonu-690v/">Zkouška pohonu na 690 V před expedicí, když má výrobní hala jen síť 400 V</a> · <a href="https://aktualne.tech/tech/vymena-transformatoru-vanocni-odstavka/">Výměna transformátoru přes vánoční odstávku závodu: co musí v prázdné továrně běžet dál</a> · <a href="https://infosvet.eu/spolecnost/divadlo-premiera-trafostanice/">Premiéra v divadle při výměně trafostanice: jak se hrálo, když budova týden neměla přípojku</a> · <a href="https://alumni.bowdoin.edu/reunion/page.aspx?pid=1111&amp;dgs6717=3&amp;tid6717=65603">Transformátor na agregátu: magnetizační proudový náraz a jak s ním počítat při dimenzování zdroje</a></p>
+</article>
+<nav class="more"><h2>Další témata</h2><ul><li><a href="kam-postavit-zalozni-zdroj-kdyz-dilna-na-dvur-fouka-teplo.html">Kam postavit záložní zdroj, když dílna na dvůr fouká teplo</a></li><li><a href="ci-je-plocha-pod-agregatem-a-kudy-smi-vest-kabely-mezi-lidmi.html">Čí je plocha pod agregátem a kudy smí vést kabely mezi lidmi</a></li><li><a href="unese-zalozni-agregat-rozbeh-i-brzdeni-pozarniho-vytahu.html">Unese záložní agregát rozběh i brzdění požárního výtahu?</a></li><li><a href="index.html">Všechna témata</a></li></ul></nav>
+<footer>Informační stránky o záložních zdrojích, elektrocentrálách a provozu bez sítě.</footer>
+</div>
+</body>
+</html>
