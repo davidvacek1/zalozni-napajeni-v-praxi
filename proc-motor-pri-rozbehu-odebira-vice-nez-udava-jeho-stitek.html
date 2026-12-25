@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Proč motor při rozběhu odebírá více, než udává jeho štítek | Záložní napájení v praxi</title>
+<meta name="description" content="Štítek elektromotoru udává výkon a proud při ustáleném chodu. Při zapnutí ale rotor stojí, a dokud se neroztočí, teče vinutím mnohem větší proud. Agregát">
+<link rel="canonical" href="https://davidvacek1.github.io/zalozni-napajeni-v-praxi/proc-motor-pri-rozbehu-odebira-vice-nez-udava-jeho-stitek.html">
+<style>*{box-sizing:border-box}body{font-family:Georgia,'Times New Roman',serif;line-height:1.7;color:#1f2328;background:#f8f9fa;margin:0}
+.wrap{max-width:720px;margin:0 auto;padding:32px 20px 64px}
+header.site{border-bottom:2px solid #1f4e79;padding-bottom:14px;margin-bottom:28px}
+header.site a{color:#1f4e79;text-decoration:none;font-weight:bold;font-size:1.05rem;letter-spacing:.02em}
+h1{font-size:1.7rem;line-height:1.25;margin:.2em 0 .6em}
+h2{font-size:1.15rem;margin:1.8em 0 .4em;color:#1d2b3a}
+p{margin:0 0 1.1em}a{color:#1f5f99}ul{padding-left:1.2em}li{margin:.3em 0}
+nav.more{margin-top:44px;padding-top:20px;border-top:1px solid #dde3ea;font-size:.95rem}
+nav.more h2{font-size:1rem;color:#4a5a6a}nav.more ul{list-style:none;padding:0}
+footer{margin-top:40px;padding-top:18px;border-top:1px solid #dde3ea;font-size:.85rem;color:#6b6b6b}
+@media(max-width:520px){h1{font-size:1.4rem}.wrap{padding:20px 16px 48px}}</style>
+</head>
+<body>
+<div class="wrap">
+<header class="site"><a href="index.html">Záložní napájení v praxi</a></header>
+<article>
+<h1>Proč motor při rozběhu odebírá více, než udává jeho štítek</h1>
+<p>Štítek elektromotoru udává výkon a proud při ustáleném chodu. Při zapnutí ale rotor stojí, a dokud se neroztočí, teče vinutím mnohem větší proud. Agregát, který celý provoz za chodu utáhne, proto může zakolísat nebo vypnout právě při rozběhu.</p>
+<h2>Kolik proudu motor při rozběhu bere</h2>
+<p>Schneider Electric uvádí pro přímé zapnutí motoru do sítě rozběhový proud 6 až 8násobek jmenovitého, u motorů třídy IE3 ABB počítá s ještě vyšším. Přesnou hodnotu pro konkrétní motor najdete v jeho katalogovém listu jako poměr záběrného a jmenovitého proudu. Se špičkou proudu přichází i krátký pokles napětí a ten poznají ostatní spotřebiče na stejném zdroji.</p>
+<p>Proud zůstává vysoký po většinu rozběhu a výrazně klesne, až když se motor blíží jmenovitým otáčkám. Čím větší setrvačnou hmotu nebo zátěž motor roztáčí, tím déle rozběh trvá a tím déle musí zdroj vysokou špičku držet.</p>
+<p>Stejně se chová vysokotlaké čerpadlo v <a href="https://poznavat.cz/penize-sluzby/mycka-kamionu-mraz/">myčce nákladních vozidel v mrazu</a>, kompresor v kovárně i odsávání pilin v dílně na hračky. Rozdíl je v tom, kolik motorů se může rozběhnout ve chvíli, kdy ostatní už běží.</p>
+<h2>Tři způsoby, jak špičku zmenšit</h2>
+<p>Rozběh hvězda-trojúhelník jde použít jen u motoru, který je pro síť 400 V určený do zapojení do trojúhelníku. Podle Siemensu sníží proud při rozběhu zhruba na třetinu proudu při přímém zapnutí. Na třetinu klesne i záběrný moment, proto se nehodí pro stroje, které se rozbíhají pod zátěží.</p>
+<p>Softstartér zvyšuje napětí na motoru postupně a podle Schneider Electric drží rozběhový proud typicky na 3,5 až 5násobku jmenovitého. Bitzer upozorňuje, že softstartér snižuje i záběrný moment, takže motor rozbíhaný proti zátěži se nemusí roztočit. Schneider dodává, že při častém spínání se softstartér přehřívá.</p>
+<p>Frekvenční měnič rozbíhá motor řízeně od nízkých otáček. Rozběhový proud tím omezí, agregát ale pak napájí samotný měnič, a to je nelineární zátěž. Velikost zdroje proto ověřte s dodavatelem podle údajů výrobce měniče.</p>
+<p>Který způsob se ke stroji hodí, posoudí elektrikář podle druhu zátěže a podle toho, jak často se motor zapíná. Úpravu pevně zapojeného stroje objednejte s předstihem, ještě před příjezdem agregátu.</p>
+<h2>Pořadí spouštění, když stroje nechcete upravovat</h2>
+<p>Bez softstartéru i měniče pomůže pořadí. Motory s největší rozběhovou špičkou spouštějte jako první, dokud zdroj nic dalšího nenapájí, a ostatní zátěž přidávejte po krocích. Motor, který spíná automatika, musí ale zdroj rozběhnout i ve chvíli, kdy už běží všechno ostatní.</p>
+<p>Týká se to kompresorů s tlakovým spínačem, čerpadel s plovákem a chlazení s termostatem. Při <a href="https://modernistavitel.cz/vrty-tepelne-cerpadlo-prosinec/">zimním vrtání pro tepelné čerpadlo</a> takto pracují kalová čerpadla, která se zapínají kdykoli během směny. V <a href="https://modernistavitel.cz/umelecky-kovar-pred-vanoci/">kovárně, kde jistič vypíná při rozběhu bucharu</a>, určuje velikost zdroje kompresor, který se rozběhne uprostřed práce.</p>
+<p>Podobně je na tom <a href="https://stylovainspirace.cz/materialy-barvy/dilna-drevene-hracky/">dílna na dřevěné hračky před Vánoci</a>, kde kompresor ke stříkací pistoli startuje sám, zatímco jede odsávání i laser. Před poptávkou si proto ke každému motoru sepište:</p>
+<ul><li>výkon a jmenovitý proud ze štítku,</li><li>poměr záběrného a jmenovitého proudu z katalogového listu,</li><li>způsob rozběhu (přímý, hvězda-trojúhelník, softstartér, měnič),</li><li>zda motor zapíná obsluha, nebo automatika.</li></ul>
+<p>Agregát stojí venku, mimo okna, dveře a nasávání vzduchu. K rozvodu dílny ho připojí elektrikář s kvalifikací přes přepínač, aby zdroj nedodával proud zpět do sítě. Pořadí zatěžování a přípustné rozběhy ověřte v návodu výrobce konkrétního stroje.</p>
+<p><strong>Zdroje k tématu:</strong> <a href="https://poznavat.cz/penize-sluzby/mycka-kamionu-mraz/">Myčka kamionů a autobusů v mrazu: ohřev vody, kartáče a sůl, kterou dopravci chtějí smýt hned</a> · <a href="https://modernistavitel.cz/vrty-tepelne-cerpadlo-prosinec/">Vrty pro tepelné čerpadlo v prosinci: vrtná souprava, výplach a kompresor na pozemku bez přípojky</a> · <a href="https://modernistavitel.cz/umelecky-kovar-pred-vanoci/">Umělecký kovář před Vánoci: výheň, buchar a svářečka v dílně, kde nestačí jistič</a> · <a href="https://stylovainspirace.cz/materialy-barvy/dilna-drevene-hracky/">Dílna na dřevěné hračky před Vánoci: soustruh, laser a lakovací box v posledních týdnech objednávek</a></p>
+</article>
+<nav class="more"><h2>Další témata</h2><ul><li><a href="jak-naplanovat-den-ohlasene-odstavky-od-zkousky-zdroje-po-kontrolu.html">Jak naplánovat den ohlášené odstávky od zkoušky zdroje po kontrolu</a></li><li><a href="jak-chranit-zdroj-naftu-a-kabely-kdyz-je-nikdo-nehlida.html">Jak chránit zdroj, naftu a kabely, když je nikdo nehlídá</a></li><li><a href="jak-zmensit-agregat-kdyz-vetsinu-vykonu-bere-topeni.html">Jak zmenšit agregát, když většinu výkonu bere topení</a></li><li><a href="index.html">Všechna témata</a></li></ul></nav>
+<footer>Informační stránky o záložních zdrojích, elektrocentrálách a provozu bez sítě.</footer>
+</div>
+</body>
+</html>
